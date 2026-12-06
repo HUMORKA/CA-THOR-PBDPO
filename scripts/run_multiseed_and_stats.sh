@@ -1,15 +1,5 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# 审稿大修必做实验一键脚本（第二批：补跑 seed=1024 与 seed=2026，输出 3 种子 Mean ± Std）
-#
-# 彻底回应审稿人 Major Concern #5（单一种子方差与统计稳健性）：
-#   在 restaurants 与 laptops 上补跑 seed=1024 和 seed=2026 的：
-#   - E2 (CA-THOR LoRA-SFT)
-#   - E3 (Random-Negative LoRA-DPO)
-#   - E4* (Prior-Balanced DPO + NLL Reg, Ours)
-#   并自动合并已有的 seed=42 结果，计算 3 种子 Mean ± Std 及多样本池化配对 t 检验！
-#
-# 用法:
 #   nohup bash scripts/run_multiseed_and_stats.sh restaurants > logs/multiseed_rest.log 2>&1 &
 #   nohup bash scripts/run_multiseed_and_stats.sh laptops > logs/multiseed_lap.log 2>&1 &
 # ==============================================================================
