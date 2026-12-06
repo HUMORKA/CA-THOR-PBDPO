@@ -1,0 +1,7 @@
+model_name_or_path: /root/absa_project/models/Qwen2.5-7B-Instruct
+adapter_name_or_path: /root/absa_project/saves/restaurants_s1024/e2_sft
+template: qwen
+export_dir: /root/absa_project/models/merged_restaurants_s1024/e2_sft_merged
+export_size: 4
+export_device: cpu
+export_legacy_format: false

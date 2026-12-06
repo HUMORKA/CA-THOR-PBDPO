@@ -1,0 +1,15 @@
+models/
+saves/
+LlamaFactory/
+logs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.jsonl
+*.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+thor-isa/

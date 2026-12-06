@@ -1,0 +1,7 @@
+model_name_or_path: /root/absa_project/models/merged_laptops_s42/e2_sft_merged
+adapter_name_or_path: /root/absa_project/saves/laptops_rev_s42/a1_naive_nll
+template: qwen
+export_dir: /root/absa_project/models/merged_laptops_s42/a1_naive_nll_merged
+export_size: 4
+export_device: cpu
+export_legacy_format: false
